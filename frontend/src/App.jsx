@@ -1,8 +1,7 @@
-
 import { useEffect, useState } from "react";
 import "./App.css";
 
-const API = "http://localhost:3000/api/recipes";
+const API = `${import.meta.env.VITE_API_URL || "http://localhost:3000"}/api/recipes`;
 
 function App() {
   const [recipes, setRecipes] = useState([]);
